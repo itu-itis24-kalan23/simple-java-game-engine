@@ -1,0 +1,187 @@
+/* General Styles */
+body {
+    font-family: "Fira Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+  }
+  
+  /* Header Styles */
+  header {
+    text-align: center;
+    background: #007BFF;
+    color: white;
+    padding: 1em 0;
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+  }
+  
+  /* About Me Section Styles */
+  .about_me {
+    text-align: center;
+    margin: 2rem auto;
+    padding: 1rem;
+    max-width: 800px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  
+  .profile_pic {
+    width: 170px;
+    border-radius: 50%;
+    margin-bottom: 1em;
+    border: 5px solid #007BFF;
+  }
+  
+  .text {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    color: #555;
+  }
+
+  .list {
+    text-align: left;
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    color: #555;
+  }
+
+  button {
+    display: block;
+    width: 100%;
+    padding: 0.5em;
+    margin: 1em 0;
+    font-size: 1em;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #357ab8;
+    transform: scale(1.05);
+  }
+  
+  /* Game Container Styles */
+  .game_container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  #score, #lives {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+  }
+
+  #submit_btn, #reset_btn {
+    margin: 1rem 0.5rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #4a90e2;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  #submit_btn:hover, #reset_btn:hover {
+    background-color: #357ab8;
+    transform: scale(1.05);
+  }
+
+  .word_container {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0;
+    gap: 1rem;
+  }
+
+  input#guess_input {
+    font-size: 1.2rem;
+    padding: 0.5rem;
+    width: 80%;
+    border: 2px solid #4a90e2;
+    border-radius: 5px;
+    margin: 1rem 0;
+    outline: none;
+  }
+  
+  input#guess_input:focus {
+    border-color: #357ab8;
+  }
+
+  /* responsive dizayn için */
+  @media (max-width: 768px) {
+    header h1 {
+      font-size: 2rem;
+    }
+  
+    .about_me, .game_container {
+      margin: 1rem;
+      padding: 1rem;
+    }
+  
+    input#guess_input {
+      width: 100%;
+    }
+  }/* Word Container */
+.word_container {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+  gap: 1rem;
+}
+
+/* Card Styles */
+.card {
+  width: 100px;
+  height: 150px;
+  perspective: 1000px;
+}
+
+.card_inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+.card.flipped .card_inner {
+  transform: rotateY(180deg);
+}
+
+.card_front, .card_back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border: 2px solid #4a90e2;
+  border-radius: 10px;
+}
+
+.card_front {
+  background-color: #ccc;
+}
+
+.card_back {
+  transform: rotateY(180deg);
+  background-size: cover;
+  background-position: center;
+}
+
+  

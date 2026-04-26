@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<html lang="en">
+<head>
+  <title>Word Prediction Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  
+  <header>
+    <h1>Word Prediction Game</h1>
+  </header>
+  <main class="game_container">
+    <!-- score display -->
+    <div id="score">Score: 0</div>
+    <!-- lives display -->
+    <div id="lives">Lives: ❤️❤️❤️</div>
+    
+    <!-- word container for cards -->
+    <div id="word_container" class="word_container"></div>
+    
+    
+    <!-- input guess -->
+    <input 
+      type="text" 
+      id="guess_input" 
+      maxlength="5" 
+      placeholder="Enter a letter or word" 
+      autocomplete="off"
+    >
+    <!-- buttons -->
+    <button id="submit_btn">Submit</button>
+    <button id="reset_btn">Reset Game</button>
+  </main>
+
+  <!-- javascript file (game.js) -->
+  <script src="game.js"></script>
+</body>
+</html>
