@@ -23,16 +23,6 @@ Structured object-oriented architecture
 Modular code design for clarity and maintainability
 Simple and extendable game logic
     
-    How to Run the Project
-Clone the repository:
-git clone https://github.com/itu-itis/introduction-to-information-systems-2024-itu-itis24-kalan23
-Navigate to the project directory:
-cd introduction-to-information-systems-2024-itu-itis24-kalan23
-Compile the Java files:
-javac Main.java
-Run the program:
-java Main
-    
     Project Structure
 src/
  ├── Main.java
